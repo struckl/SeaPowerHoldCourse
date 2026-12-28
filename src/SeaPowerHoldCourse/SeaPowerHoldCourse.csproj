@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--The common part (framework, game references, deploy, the reference to R.A.T.S. Rigging) comes from Rigging's
+      build\Rats.Mod.props: SeaPowerRigging\build\Rats.Mod.props in the workspace.
+      -p:RatsWorkspace=<workspace> builds from a clone outside it, -p:RatsRigging=<folder>\ against another copy of the Rigging repo.-->
+  <PropertyGroup>
+    <AssemblyName>SeaPowerHoldCourse</AssemblyName>
+    <RootNamespace>SeaPowerHoldCourse</RootNamespace>
+    <Product>R.A.T.S. Hold Course for Sea Power.</Product>
+    <Version>0.1.0</Version>
+    <ModFilesRoot>..\..\mod\</ModFilesRoot>
+    <RatsWorkspace Condition="'$(RatsWorkspace)' == ''">$([MSBuild]::GetDirectoryNameOfFileAbove($(MSBuildProjectDirectory), mods.json))</RatsWorkspace>
+    <RatsRigging Condition="'$(RatsRigging)' == ''">$([MSBuild]::EnsureTrailingSlash('$(RatsWorkspace)'))SeaPowerRigging\</RatsRigging>
+  </PropertyGroup>
+
+  <Import Project="$(RatsRigging)build\Rats.Mod.props" />
+
+</Project>

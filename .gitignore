@@ -1,0 +1,19 @@
+bin/
+obj/
+dist/
+.vs/
+.claude/
+__pycache__/
+.venv/
+.env
+
+# Post drafts never go into this public repo: they live in the private workspace repo (posts/<mod>/)
+workshop/posts-*/
+workshop/reddit/
+workshop/discord/
+workshop/promotion.md
+
+# test plans, records, checklists and test shots live in the private workspace (tests/<mod>/), never in this repo
+docs/test-*
+docs/testing.md
+**/test-shots*/
