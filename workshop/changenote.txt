@@ -1,3 +1,0 @@
-0.1.0: first version.
-- Ships keep your course while they fire missiles, and turn only when they have to.
-- Needs Keel and R.A.T.S. Rigging
