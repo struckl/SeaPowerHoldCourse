@@ -10,7 +10,7 @@ public class Plugin : IAnchorChainMod
 {
     public const string Guid = "dev.sewerlabs.seapowerholdcourse";
     public const string Name = "R.A.T.S. Hold Course";
-    public const string Version = "0.1.0";
+    public const string Version = "0.1.1";
 
     public void TriggerEntryPoint() => Start();
 

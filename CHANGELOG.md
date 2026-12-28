@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.1 - 2026-12-28 - every ship does it
+
+### For players
+
+- **Every ship fires on its course now**, also the ones you do not command
+  - The switch on the Options tab is now *Only for your own ships*, off by default
+
 ## 0.1.0 - 2026-12-28 - first release
 
 ### For players

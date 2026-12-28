@@ -24,6 +24,6 @@ Short list in the [README](../README.md).
 - The turn before a target is in range.
 - Steering into range, collision avoidance, torpedo evasion, *Allow Alignment*.
 
-## Open before the first release
+## Not tried yet
 
-- Try it together with Alternative Weapons Control
+- Together with Alternative Weapons Control, which also changes how ships steer in an attack

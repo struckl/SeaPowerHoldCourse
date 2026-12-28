@@ -53,7 +53,7 @@ internal static class FiringTurn
 
     // A ship that waits to come into range has no launcher on the order yet: the game's turn stays.
     private static bool Applies(AlignUnitToTarget task, ObjectBase unit) =>
-        Settings.Active.Value && !task._isPrep && unit is Vessel ship && (Settings.AllShips.Value || ship.IsPlayerObject)
+        Settings.Active.Value && !task._isPrep && unit is Vessel ship && (ship.IsPlayerObject || !Settings.OwnShipsOnly.Value)
         && task._ap != null && task._ap._type == Ammunition.Type.Missile && task._firingArcs != null;
 
     private static void Narrow(AlignUnitToTarget task, ObjectBase ship)

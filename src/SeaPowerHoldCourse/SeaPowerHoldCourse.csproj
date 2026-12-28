@@ -7,7 +7,7 @@
     <AssemblyName>SeaPowerHoldCourse</AssemblyName>
     <RootNamespace>SeaPowerHoldCourse</RootNamespace>
     <Product>R.A.T.S. Hold Course for Sea Power.</Product>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <ModFilesRoot>..\..\mod\</ModFilesRoot>
     <RatsWorkspace Condition="'$(RatsWorkspace)' == ''">$([MSBuild]::GetDirectoryNameOfFileAbove($(MSBuildProjectDirectory), mods.json))</RatsWorkspace>
     <RatsRigging Condition="'$(RatsRigging)' == ''">$([MSBuild]::EnsureTrailingSlash('$(RatsWorkspace)'))SeaPowerRigging\</RatsRigging>
